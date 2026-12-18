@@ -30,7 +30,7 @@ const Hero = () => {
           <div className="mb-8">
             <div className="w-32 h-32 mx-auto rounded-full overflow-hidden border-4 border-primary/20 glow-subtle">
               <img 
-                src="/lovable-uploads/4f839186-f0b0-402a-914a-7305305d78f3.png" 
+                src="/images/4f839186-f0b0-402a-914a-7305305d78f3.png" 
                 alt="Rafael Melinsky" 
                 className="w-full h-full object-cover"
               />
